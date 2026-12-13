@@ -30,4 +30,4 @@ Install Nginx reverse proxy to make this application available
 `sudo apt install nginx`
 
 ## Troubleshooting & Deployment Log
-See [TROUBLESHOOTING.md](./TROUBLESHOOTING.md) for a step-by-step log of CI/CD, Docker, AWS EC2, and Django issues resolved during deployment.
+See [TROUBLESHOOTING.md](./errors/TROUBLESHOOTING.md) for a step-by-step log of CI/CD, Docker, AWS EC2, and Django issues resolved during deployment.
