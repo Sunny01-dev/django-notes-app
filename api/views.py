@@ -72,7 +72,7 @@ def deleteNote(request, pk):
 def createNote(request):
     data = request.data
     note = Note.objects.create(
-        body=data['body']
+        body = data.get('body', '')  #this is the line where i made the changes otherwise it will not connect with the Database!!
     )
     serializer = NoteSerializer(note, many=False)
     return Response(serializer.data)
